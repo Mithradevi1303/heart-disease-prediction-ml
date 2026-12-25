@@ -85,37 +85,7 @@ It correctly identified all 16 actual heart disease cases in the test dataset.
 The complete preprocessing and Gradient Boosting pipeline was saved using Joblib.
 
 The saved pipeline was loaded and tested with a new patient record to demonstrate prediction.
-
-## How to Run the Project
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/heart-disease-prediction-ml.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd heart-disease-prediction-ml
-   ```
-
-3. Install the required libraries:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Open the Jupyter Notebook:
-
-   ```bash
-   jupyter notebook
-   ```
-
-5. Run the notebook cells in sequence.
-
-Download and extract the dataset using the source link provided in the project notebook.
-
+   `
 ## Project Limitations
 
 - The dataset contains only 180 records.
